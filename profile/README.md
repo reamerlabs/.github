@@ -1,34 +1,47 @@
 # Reamer Labs
 
-Quantitative trading solutions: a backtesting and live trading engine for
-Python and C++, and an institutional order-management core, both running on
-your own machines.
+Reamer Research, the quant workstation built on a high-performance C++
+core, and Reamer Server, the institutional order-management core, both
+running on your own machines.
 
 **[Website](https://reamerlabs.com)** ·
-**[Download](https://reamerlabs.com/download)** ·
+**[Tour](https://reamerlabs.com/tour)** ·
 **[Docs](https://reamerlabs.com/docs)** ·
 **[Pricing](https://reamerlabs.com/pricing)**
 
 ## Reamer Research
 
-A backtesting and live trading engine for Python and C++. Each bar is
-replayed as a seeded tick path, so stops, targets and limits fill inside the
-bar, and every trade can be checked in visual trade diagnostics. The relay
-sends the same orders live through your own broker. Runs on Linux, macOS on
-Apple silicon, and Windows through WSL2; the free kit runs in Evaluation Mode
-without a key.
+Reamer Research is a quant workstation built on a high-performance C++ core.
+Describe a strategy in plain English, and your AI agent writes it,
+backtests it and shows you every trade.
+
+```bash
+pip install reamer-research
+reamer-research
+```
+
+![One request: the agent writes a moving-average strategy, backtests it and opens its trades](https://media.reamerlabs.com/research-5/hero.gif)
+
+You chat with the agent you already use (Claude Code, Codex, Gemini CLI,
+Cursor or OpenCode), and six tabs fill as it works: Strategy, Data,
+Analysis, Backtest, Trade diagnostics and Live. Live trading at Alpaca,
+Interactive Brokers and crypto exchanges through ccxt is still in testing.
+Linux, macOS on Apple silicon and Windows; free to install in Evaluation
+Mode, $20 per seat per month for the full product. For quants who code, the
+same core is a Python library (`pip install reamer-py`) and a one-header C++
+wrapper.
 
 | Repository | What it holds |
 |---|---|
-| [reamer-research](https://github.com/reamerlabs/reamer-research) | Download links, first run and support: open an issue for bugs and questions |
-| [reamer-research-examples](https://github.com/reamerlabs/reamer-research-examples) | MIT example strategies, templates and data scripts for CSV, `.bin`, Parquet, Alpaca and Databento |
-| [reamer-research-mcp](https://github.com/reamerlabs/reamer-research-mcp) | MCP server and Claude Code plugin: backtest from Claude, Cursor and other MCP clients |
+| [reamer-research](https://github.com/reamerlabs/reamer-research) | The app and the library: install, first run, and support through issues |
+| [reamer-research-examples](https://github.com/reamerlabs/reamer-research-examples) | MIT example strategies, templates, data scripts and live broker adapters, for quants who code |
+| [reamer-research-mcp](https://github.com/reamerlabs/reamer-research-mcp) | MCP server and Claude Code plugin: the C++ core from Claude, Cursor and other MCP clients |
 | [research-engine-benchmark](https://github.com/reamerlabs/research-engine-benchmark) | Backtrader, NautilusTrader, QuantConnect LEAN and Reamer Research on the same strategies and data, with runners and raw results |
 
 ## Reamer Server
 
-The order-management core trading firms build their own live system around,
-for Linux. See [reamerlabs.com/products/reamer-server](https://reamerlabs.com/products/reamer-server).
+The institutional order-management core trading firms build their own live
+system around, for Linux. See [reamerlabs.com/products/reamer-server](https://reamerlabs.com/products/reamer-server).
 
 ## Contact
 

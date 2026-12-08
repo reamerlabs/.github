@@ -1,6 +1,6 @@
 # Reamer Labs
 
-Reamer Research, the quant workstation built on a high-performance C++
+Reamer Research, the AI-driven research, backtesting, and live trading workstation built on a high-performance C++
 core, and Reamer Server, the institutional order-management core, both
 running on your own machines.
 
@@ -11,7 +11,7 @@ running on your own machines.
 
 ## Reamer Research
 
-Reamer Research is a quant workstation built on a high-performance C++ core.
+Reamer Research is an AI-driven research, backtesting, and live trading workstation built on a high-performance C++ core.
 Describe a strategy in plain English, and your AI agent writes it,
 backtests it and shows you every trade.
 

@@ -1,24 +1,26 @@
 # Reamer Labs
 
-Reamer Research, the AI-driven research, backtesting, and live trading
-workstation built to trade a quarter of a million assets at once, and
-Reamer Server, the
-institutional order-management core, both running on your own machines.
+Build your own AI trading bot. Reamer Labs makes Reamer Research, an AI
+trading app for building, testing and running your own trading bot, on your
+own computer.
 
 **[Website](https://reamerlabs.com)** ·
 **[Tour](https://reamerlabs.com/tour)** ·
+**[How to build an AI trading bot](https://reamerlabs.com/faq/can-ai-build-a-trading-bot)** ·
 **[Docs](https://reamerlabs.com/docs)** ·
 **[Pricing](https://reamerlabs.com/pricing)**
 
 ## Reamer Research
 
-Reamer Research is an AI-driven research, backtesting, and live trading
-workstation built to trade a quarter of a million assets at once. Describe a strategy in
-plain English, and your AI agent writes it, backtests it and shows you
-every trade.
+Reamer Research is an AI trading app for building, testing and running your
+own trading bot. Describe a strategy in plain English, AI writes it, you test
+it on years of data and see every trade on its chart, then run it live at your
+own broker with your own limits.
 
-Built to trade a quarter of a million assets at once: one bar takes up to
-262,144 orders, and the number of tickers has no limit. On a 2017 laptop,
+[Install free](https://reamerlabs.com/download): 14 days with every backtest at
+full size, no card. Then $20 a month, which opens live trading.
+
+One bar takes up to 262,144 orders, and the number of tickers has no limit. On a 2017 laptop,
 Reamer Research 5.14.0 (engine 4.26.0) backtested 50,000 stocks over 20
 years of daily bars, mean-variance rebalanced every month, in 4.7 minutes,
 and ran one bar of 262,144 orders in 4.84 s. Pushed to the limit, the same
@@ -28,11 +30,6 @@ in 30.6 minutes on Reamer Research 5.14.0 (engine 4.26.1): 93 GB of bars,
 ([how it was measured](https://reamerlabs.com/trade-the-world),
 [scripts and results](https://github.com/reamerlabs/reamer-research-examples/tree/main/research/capacity-curve)).
 
-```bash
-uv tool install reamer-research
-reamer-research
-```
-
 ![One request: the agent writes a moving-average strategy, backtests it and opens its trades](https://media.reamerlabs.com/research-5/hero.gif)
 
 You chat with the built-in Gemini agent on a free Google key or the agent
@@ -41,10 +38,7 @@ Backtest, Trade diagnostics, Analysis and Live. Fetch your own data in one
 ask from Alpaca, Databento, MetaTrader 5 or any REST API. The Live tab
 trades one strategy on any number of symbols at Alpaca, ccxt exchanges or
 MetaTrader 5 brokers, under limits you set, with loss stops and a kill
-switch. Linux, macOS on Apple silicon and Windows; free to install in
-Evaluation Mode, $20 per seat per month for the full workstation. For traders who
-write their own code, the same core is `pip install reamer-py` and a one-header C++
-wrapper.
+switch. It runs on Linux, macOS on Apple silicon and Windows.
 
 | Repository | What it holds |
 |---|---|

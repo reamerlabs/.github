@@ -8,6 +8,7 @@ Your data. Your broker. Your AI. Your computer.
 
 **[Website](https://reamerlabs.com)** ·
 **[Tour](https://reamerlabs.com/tour)** ·
+**[Watch it work, 4:35](https://youtu.be/yrgpmiiHmA8)** ·
 **[How to backtest your setup](https://reamerlabs.com/faq/how-to-backtest-a-trading-strategy)** ·
 **[Docs](https://reamerlabs.com/docs)** ·
 **[Pricing](https://reamerlabs.com/pricing)**
@@ -19,7 +20,22 @@ real costs, then trades it live at your broker, under limits you set. Every
 trade opens on its own chart, so you can see why it won or lost.
 
 [Install free](https://reamerlabs.com/download): 14 days with every backtest at
-full size, no card. Then $20 a month, which opens live trading.
+full size, started with one click, no card and no email. Then $20 a month,
+which opens live trading.
+
+![One request: the agent writes a moving-average strategy, backtests it and opens its trades](https://media.reamerlabs.com/research-5/hero.gif)
+
+Sign in with ChatGPT and start asking: a free plan works, within OpenAI's
+limits, and the agent it uses comes with the app. Or connect Claude Code,
+Cursor, Gemini CLI or OpenCode. Six tabs fill as it works: Strategy, Data,
+Analysis, Backtest, Trade diagnostics and Live. Ask for RSI, MACD, ATR or any
+of more than 150 indicators by name, or describe the formula of your own.
+
+Fetch your own data in one ask from Alpaca, Databento, a crypto exchange,
+MetaTrader 5 on Windows or any vendor with a REST API. The Live tab
+trades one strategy on any number of symbols at Alpaca, ccxt exchanges or
+MetaTrader 5 brokers, under limits you set, with loss stops and a kill
+switch. It runs on Linux, macOS on Apple silicon and Windows.
 
 One bar takes up to 262,144 orders, and the number of tickers has no limit. On a 2017 laptop,
 Reamer Research 5.14.0 (engine 4.26.0) backtested 50,000 stocks over 20
@@ -30,16 +46,6 @@ in 30.6 minutes on Reamer Research 5.14.0 (engine 4.26.1): 93 GB of bars,
 63 million orders, every one filled. These were speed tests, so the prices
 were generated to fill markets that size
 ([scripts and results](https://github.com/reamerlabs/reamer-research-examples/tree/main/research/capacity-curve)).
-
-![One request: the agent writes a moving-average strategy, backtests it and opens its trades](https://media.reamerlabs.com/research-5/hero.gif)
-
-You chat with the built-in Gemini agent on a free Google key or the agent
-you already use (Claude Code, Codex, Gemini CLI, Cursor or OpenCode), and six tabs fill as it works: Data, Strategy,
-Backtest, Trade diagnostics, Analysis and Live. Fetch your own data in one
-ask from Alpaca, Databento, MetaTrader 5 or any REST API. The Live tab
-trades one strategy on any number of symbols at Alpaca, ccxt exchanges or
-MetaTrader 5 brokers, under limits you set, with loss stops and a kill
-switch. It runs on Linux, macOS on Apple silicon and Windows.
 
 | Repository | What it holds |
 |---|---|
